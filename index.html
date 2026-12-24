@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AND PHYS — подготовка к ЕГЭ по физике</title>
+  <meta name="theme-color" content="#f7f6ee">
+  <link rel="icon" href="assets/borzoi-peek.webp">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/learn.css">
+</head>
+<body>
+  <svg class="bg-blob blob-top-right" viewBox="0 0 200 200" aria-hidden="true"><path d="M44.7,-76.4C58.8,-69.2,71.8,-59.1,79.6,-45.8C87.4,-32.6,90,-16.3,88.5,-0.9C87,14.6,81.4,29.2,72.4,41.4C63.4,53.6,51,63.4,37.3,70.7C23.6,78,8.6,82.8,-6.2,83.5C-21,84.2,-42,80.8,-56.7,70.6C-71.4,60.4,-79.8,43.4,-84.1,25.7C-88.4,8,-88.6,-10.4,-81.8,-25.8C-75,-41.2,-61.2,-53.6,-46.3,-60.7C-31.4,-67.8,-15.7,-69.6,-0.2,-69.2C15.3,-68.8,30.6,-83.6,44.7,-76.4Z" transform="translate(100 100)" /></svg>
+  <svg class="bg-blob blob-bottom-left" viewBox="0 0 200 200" aria-hidden="true"><path d="M39.5,-67.2C51.9,-60.4,63.1,-50.8,70.6,-38.6C78.1,-26.4,81.9,-11.6,80.3,2.5C78.7,16.6,71.7,30,62.3,41.2C52.9,52.4,41.1,61.4,27.8,67.3C14.5,73.2,-0.3,76,-14.8,73.5C-29.3,71,-43.5,63.2,-55.1,52.1C-66.7,41,-75.7,26.6,-78.8,11C-81.9,-4.6,-79.1,-21.4,-70.7,-34.7C-62.3,-48,-48.3,-57.8,-34.4,-63.9C-20.5,-70,-6.7,-72.4,6.4,-71.3C19.5,-70.2,27.1,-74,39.5,-67.2Z" transform="translate(100 100)" /></svg>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a class="logo-mini-btn" href="#home" aria-label="На главную">
+        <span class="logo-mini-fallback">
+          <svg class="atom-mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6"><ellipse cx="50" cy="50" rx="42" ry="15" transform="rotate(30 50 50)"/><ellipse cx="50" cy="50" rx="42" ry="15" transform="rotate(-30 50 50)"/><ellipse cx="50" cy="50" rx="42" ry="15" transform="rotate(90 50 50)"/><circle cx="50" cy="50" r="7" fill="currentColor"/></svg>
+          AND PHYS
+        </span>
+      </a>
+      <nav aria-label="Главное меню"><ul class="nav-links">
+        <li><a class="nav-btn" data-tab="home" href="#home">Главная</a></li>
+        <li><a class="nav-btn" data-tab="sims" href="#sims">Симуляции</a></li>
+        <li><a class="nav-btn" data-tab="tasks" href="#tasks">Поиск задач</a></li>
+        <li><a class="nav-btn" data-tab="notes" href="#notes">Конспекты</a></li>
+        <li><a class="nav-btn" data-tab="about" href="#about">О проекте</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="tab-home" class="page-section active" aria-label="Главная">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1 class="hero-title">AND PHYS</h1>
+          <p class="hero-subtitle">Подготовка к ЕГЭ по физике с заботой и <span class="underline-sketch">наглядностью</span></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#sims">Открыть симуляции ↗</a>
+            <a class="btn btn-secondary" href="#tasks">Найти задачу</a>
+          </div>
+        </div>
+        <div class="hero-visual"><img src="assets/borzoi-laptop.webp" alt="Борзая AND PHYS за ноутбуком" class="mascot-main" onerror="this.style.display='none';" /></div>
+      </div>
+      <div class="features-row">
+        <a href="#sims" class="feature-pill">
+          <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5"><circle cx="24" cy="24" r="20"/><path d="M20 14L34 24L20 34Z" fill="currentColor" stroke="none"/></svg>
+          <div class="feature-text">Интерактивные<br>симуляции</div>
+        </a>
+        <a href="#tasks" class="feature-pill">
+          <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="8" y="5" width="32" height="38" rx="5"/><path d="M16 16H32M16 24H32M16 32H27"/></svg>
+          <div class="feature-text">Поиск задач<br>по условию</div>
+        </a>
+        <a href="#notes" class="feature-pill">
+          <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="24" r="6"/><path d="M24 3V10M24 38V45M3 24H10M38 24H45M9 9L14 14M34 34L39 39M39 9L34 14M14 34L9 39"/></svg>
+          <div class="feature-text">Конспекты<br>по темам</div>
+        </a>
+      </div>
+    </section>
+
+    <section id="tab-sims" class="page-section view" aria-label="Симуляции"></section>
+    <section id="tab-lab" class="page-section view" aria-label="Опыт"></section>
+    <section id="tab-notes" class="page-section view" aria-label="Конспекты"></section>
+    <section id="tab-tasks" class="page-section view" aria-label="Поиск задач"></section>
+
+    <section id="tab-about" class="page-section" aria-label="О проекте">
+      <div class="section-header"><h1>О проекте</h1><p>Образовательный проект по физике</p></div>
+      <div class="about-card">
+        <p><b>AND PHYS</b> — образовательный проект для подготовки к ЕГЭ по физике. Его цель — сделать изучение физических явлений наглядным, понятным и интересным.</p>
+        <p>Начни с <a href="#tasks">поиска задачи</a> или выбери <a href="#sims">опыт</a>. Поменяй один параметр, останови модель и сравни показания. Если что-то ускользнуло, нажми «Совсем не понятно?» под опытом. Борзая покажет, за чем следить, и поможет найти <a href="#notes">конспект</a>.</p>
+        <img src="assets/borzoi-idea.webp" alt="Борзая — маскот AND PHYS" class="about-dog" loading="lazy" onerror="this.style.display='none';" />
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>AND PHYS</span><span>Образовательный проект по физике</span></div></footer>
+
+  <noscript>Для работы опытов и поиска включите JavaScript в браузере.</noscript>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

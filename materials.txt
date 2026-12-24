@@ -1,0 +1,6 @@
+---
+layout: null
+---
+ANDPHYS-FILES
+{% for file in site.static_files %}{% if file.extname == ".png" or file.extname == ".pdf" %}{{ file.path | remove_first: "/" }}
+{% endif %}{% endfor %}
